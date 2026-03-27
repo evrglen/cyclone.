@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CYCLONE</title>
+    <link rel="icon" href="img/snake-bracelet.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!--1 -->
+    <section class="screen">
+        <div class="screen__inner">
+            <div class="decoration">
+                <img src="img/corner-left.png" alt="" class="screen__corner screen__corner--left">
+                <img src="img/corner-right.png" alt="" class="screen__corner screen__corner--right">
+            </div>
+
+            <div class="content">
+                <div class="title">
+                    <h1>
+                        <span class="title__text">CYCL</span>
+
+                        <span class="part-lone">
+                            <img id="snake" class="title__image" src="img/snake-bracelet.png" alt="">
+                            <span class="logo__star">✦</span>
+                        </span>
+
+                        <span class="title__text">NE</span>
+                    </h1>
+                </div>
+
+                <p class="subtitle">форма и материя</p>
+            </div>
+        </div>
+
+        <img id="bg-image" src="img/crack-1.png" alt="">
+    </section>
+
+    <!--2 -->
+    <section class="shapes-screen">
+        <img class="shapes-screen__crack" src="img/crack-2.png" alt="">
+        <div class="shapes-screen__glow" id="drag-glow"></div>
+
+        <div class="shapes-screen__header">
+            <p class="shapes-screen__accent">символика</p>
+            <h2 class="shapes-screen__title">подбор формы</h2>
+        </div>
+
+        <div class="center-dropzone" id="center-dropzone"></div>
+
+        <div class="orbit-composition shapes-area">
+            <img
+                src="img/triangle.png"
+                alt="triangle"
+                class="shape draggable shape--triangle"
+                data-name="треугольник"
+                data-fact="задает<br>направление"
+            >
+
+            <img
+                src="img/square.png"
+                alt="square"
+                class="shape draggable shape--square"
+                data-name="прямоугольник"
+                data-fact="создает<br>опору"
+            >
+
+            <img
+                src="img/needle.png"
+                alt="needle"
+                class="shape draggable shape--needle"
+                data-name="игла"
+                data-fact="усиливает<br>точность"
+            >
+
+            <img
+                src="img/open-circle.png"
+                alt="open circle"
+                class="shape draggable shape--open-circle"
+                data-name="полукруг"
+                data-fact="сохраняет<br>свободу"
+            >
+
+            <img
+                src="img/spiral.png"
+                alt="spiral"
+                class="shape draggable shape--spiral"
+                data-name="спираль"
+                data-fact="развивает<br>движение"
+            >
+
+            <img
+                src="img/ring.png"
+                alt="ring"
+                class="shape draggable shape--ring"
+                data-name="кольцо"
+                data-fact="возвращает<br>целостность"
+            >
+
+            <div class="bowl-wrap">
+                <p class="bowl-wrap__accent" id="bowl-name"></p>
+                <p class="bowl-wrap__fact" id="bowl-fact"></p>
+                <img src="img/bowl.png" alt="bowl" class="bowl">
+            </div>
+        </div>
+    </section>
+
+    <!-- 3 -->
+    <section class="material-screen">
+        <img src="img/bg-texture.png" alt="" class="material-screen__bg">
+        <div class="material-screen__texture-fade"></div>
+
+        <h2 class="material-screen__title">подбор материала</h2>
+
+        <div class="material-screen__info">
+            <h3 class="material-screen__name">
+                <span id="material-name">алюминий</span>
+                <img src="img/arrow.png" alt="" class="material-screen__arrow" id="material-next">
+            </h3>
+
+            <p class="material-screen__fact" id="material-fact">
+                очень легкий<br>(почти в три раза легче стали)
+            </p>
+        </div>
+
+        <img src="img/hands.png" alt="" class="hands">
+        <img src="img/aluminium.png" alt="" class="aluminium" id="screen3-material-image">
+    </section>
+
+ <!-- 4 -->
+<section class="pressure-screen">
+    <div class="pressure-screen__content">
+
+        <img src="img/heart.png" alt="" class="pressure-screen__heart">
+
+        <h2 class="pressure-screen__title">
+            как ведут себя материалы<br>под давлением?
+        </h2>
+
+        <div class="pressure-screen__top" id="pressure-top" role="button" tabindex="0">
+            <div class="pressure-screen__top-inner">
+                <span class="pressure-screen__value" id="pressure-value">0</span>
+                <span class="pressure-screen__unit">мпа</span>
+            </div>
+        </div>
+
+        <div class="pressure-screen__lower">
+            <h3 class="pressure-screen__material" id="pressure-material">алюминий</h3>
+
+            <img src="img/arrowleft.png" alt="" id="arrowleft" class="pressure-screen__arrow pressure-screen__arrow--left">
+            <img src="img/arrowright.png" alt="" id="arrowright" class="pressure-screen__arrow pressure-screen__arrow--right">
+        </div>
+
+    </div>
+
+    <img src="img/aluminent.png" alt="" id="material-image" class="pressure-screen__flower">
+</section>
+
+<!--5-->
+<section class="system-screen">
+    <div class="system-screen__content">
+        <div class="system-screen__top-links">
+            <span class="system-screen__link system-screen__link--balance">баланс</span>
+            <span class="system-screen__link system-screen__link--frame">каркас</span>
+            <span class="system-screen__link system-screen__link--energy">энергия</span>
+            <span class="system-screen__link system-screen__link--plastic">пластика</span>
+        </div>
+
+        <img src="img/rose.png" alt="" class="system-screen__rose">
+        <img src="img/heart.png" alt="" class="system-screen__heart">
+
+        <h2 class="system-screen__title system-screen__title--top">cyclone</h2>
+        <h2 class="system-screen__title system-screen__title--bottom">cyclone</h2>
+
+        <p class="system-screen__text">
+            коллекция украшений это<br>
+            индивидуальная система выбора
+        </p>
+
+        <img src="img/snakey.png" alt="" class="system-screen__snake">
+        <img src="img/ringo.png" alt="" class="system-screen__ring" id="falling-ring">
+        <img src="img/ringo.png" class="system-screen__ring" id="ring1">
+<img src="img/ring2.png" class="system-screen__ring" id="ring2">
+<img src="img/ring3.png" class="system-screen__ring" id="ring3">
+    </div>
+</section>
+
+<section class="silver-screen">
+    <img src="img/bg-texture.png" alt="" class="silver-screen__bg">
+
+    <h2 class="silver-screen__title">серебро</h2>
+
+    <div class="silver-screen__roses">
+        <img src="img/silrose.png" alt="" class="silver-screen__rose silver-screen__rose--left">
+        <img src="img/silrose.png" alt="" class="silver-screen__rose silver-screen__rose--center">
+        <img src="img/silrose.png" alt="" class="silver-screen__rose silver-screen__rose--right">
+    </div>
+
+    <div class="silver-screen__slider">
+        <div class="silver-screen__track">
+            <div class="silver-screen__line"></div>
+            <img src="img/circle.png" alt="" class="silver-screen__circle" id="slider-circle">
+        </div>
+
+        <div class="silver-screen__labels">
+            <span>новый</span>
+            <span>постаревший</span>
+        </div>
+
+        <div class="silver-screen__controls">
+            <img src="img/arrowleft.png" alt="" class="silver-screen__arrow" id="left">
+            <img src="img/arrowright.png" alt="" class="silver-screen__arrow" id="right">
+        </div>
+    </div>
+</section>
+
+<script src="main.js"></script>
+</body>
+</html>
